@@ -152,7 +152,7 @@ wcwidth==0.2.14
 webcolors==25.10.0
 webencodings==0.5.1
 websocket-client==1.9.0
-wheel==0.45.1
+wheel==0.46.2
 widgetsnbextension==4.0.15
 xxhash==3.6.0
 yarl==1.22.0
