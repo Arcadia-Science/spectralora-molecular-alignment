@@ -99,7 +99,7 @@ pydantic_core==2.41.5
 pyg_lib==0.5.0; platform_system == "Darwin"
 pyg_lib==0.5.0; platform_system == "Linux" and platform_machine == "x86_64"
 pyg_lib==0.5.0; platform_system == "Windows" and platform_machine == "AMD64"
-Pygments==2.19.2
+Pygments==2.20.0
 pyparsing==3.3.1
 pytest==9.0.2
 python-dateutil==2.9.0.post0
